@@ -118,16 +118,6 @@ Passionate about software development, technology, artificial intelligence, and 
 </p>
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kai2339x&theme=tokyo-night"/>
-
-</p>
-
----
-
 <p align="center">
 ✨ “Code, Create, Learn, Repeat.” ✨
 </p>
