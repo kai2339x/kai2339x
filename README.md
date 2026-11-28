@@ -1,72 +1,84 @@
-<h1 align="center">Hi 👋, I'm Yobi Eibi Muñoz Zenizario</h1>
+<h1 align="center">Hi 👋, I'm Yobi</h1>
 
 <h3 align="center">
-💻 Software Engineering | Game Development Enthusiast | AI & Backend Developer
+Software Developer | Game Development | App & Web Development
 </h3>
 
 <p align="center">
-Passionate about software development, technology, artificial intelligence, and creating innovative digital experiences.
+Building applications, web solutions and interactive worlds.
+Always creating, experimenting and leveling up. 🚀
 </p>
 
----
-
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Game+Development+Enthusiast;AI+and+Backend+Developer;Building+Interesting+Projects+Every+Day" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Software+Developer;Game+Development+Enthusiast;Building+with+Unreal+Engine+5+%26+Unity;Apps%2C+Websites+%26+Interactive+Worlds;Turning+Ideas+into+Code+%F0%9F%9A%80" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Software Engineering Student
-- 💡 Interested in:
-  - Artificial Intelligence
-  - Backend Development
-  - Game Development
-  - Software Architecture
-  - Data Structures & Algorithms
-
-- 🔭 Currently building:
-  - C++ & .NET Applications
-  - Interactive Software Solutions
-
-- 🌱 Currently learning:
-  - Machine Learning
-  - Design Patterns
-  - Full Stack Development
-  - Advanced C++
-
-- ⚡ I enjoy creating projects that combine technology, creativity, and problem solving.
+- 💻 I enjoy developing applications, websites and software solutions.
+- 🎮 Interested in creating video games and immersive interactive worlds.
+- 🛠️ I work with C++, Unreal Engine 5, Unity and different technologies.
+- 🧠 I enjoy solving problems, learning new things and experimenting with ideas.
+- 🌱 Currently improving my skills in game development, software architecture and full-stack development.
+- ⚡ I believe the best way to learn is by building things.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-<p align="center">
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,cs,python,java,js,html,css,mysql,git,github,vscode,visualstudio,dotnet" />
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,cs,java,python,js" />
+</p>
 
+### 🎮 Game Development & 3D
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unreal,unity,blender" />
+</p>
+
+### 🌐 Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,dotnet" />
+</p>
+
+### 🗄️ Databases & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,visualstudio" />
 </p>
 
 ---
 
-## 🎮 Interests
+## 🎯 What I'm Interested In
 
-- 🎮 Game Development
+- 🎮 Game Development & Game Design
+- 🌍 Creating immersive worlds and interactive experiences
+- 💻 Software & Application Development
+- 🌐 Web Development
 - 🤖 Artificial Intelligence
-- 🧠 Problem Solving
-- ⚙️ Software Engineering
-- 💻 Desktop Applications
+- 🧩 Software Architecture & Design Patterns
+- 🧠 Data Structures & Algorithms
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kai2339x&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kai2339x&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+---
 
 ## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=kai2339x&theme=tokyonight"/>
-
+  <img src="https://streak-stats.demolab.com?user=kai2339x&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -74,50 +86,34 @@ Passionate about software development, technology, artificial intelligence, and 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=kai2339x&theme=tokyonight&row=1&column=6"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=kai2339x&theme=tokyonight&no-frame=true&row=1&column=6"/>
 </p>
 
 ---
 
-## 📫 Contact Me
+## 📫 Connect With Me
 
 <p align="center">
+  <a href="mailto:munozeibi@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
-<a href="mailto:munozeibi@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yobi-eibi-muñoz-zenizario-422033358">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/yobi-eibi-mu%C3%B1oz-zenizario-422033358">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-## 📌 GitHub Overview
+## 👾 Profile Stats
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=kai2339x&label=Visitors&color=blueviolet&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=kai2339x&label=Profile+Views&color=blueviolet&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/kai2339x?style=for-the-badge&logo=github&label=Followers"/>
 </p>
 
-<p align="center">
-
-<img src="https://img.shields.io/github/followers/kai2339x?style=for-the-badge&logo=github" />
-
-<img src="https://img.shields.io/github/stars/kai2339x?style=for-the-badge" />
-
-</p>
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kai2339x&theme=tokyonight"/>
-
-</p>
 ---
 
 <p align="center">
-✨ “Code, Create, Learn, Repeat.” ✨
+  <i>"Turning ideas into code and code into experiences."</i> 🚀
 </p>
