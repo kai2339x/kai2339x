@@ -83,14 +83,6 @@ Always creating, experimenting and leveling up. 🚀
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kai2339x&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
-
----
-
 ## 📫 Connect With Me
 
 <p align="center">
